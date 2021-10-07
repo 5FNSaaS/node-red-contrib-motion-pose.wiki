@@ -42,8 +42,8 @@
 ## Solved
 
 <div align="center">
-<img width="450px" src="https://user-images.githubusercontent.com/45550607/136340703-9c889aae-6cb7-47e5-ba59-b2f66023d862.gif">
-<img width="450px" src="https://user-images.githubusercontent.com/45550607/136331864-815c6c30-d59e-4eff-a460-9e20bb75bf32.gif">
+<img width="400px" src="https://user-images.githubusercontent.com/45550607/136340703-9c889aae-6cb7-47e5-ba59-b2f66023d862.gif">
+<img width="400px" src="https://user-images.githubusercontent.com/45550607/136331864-815c6c30-d59e-4eff-a460-9e20bb75bf32.gif">
 </div><br>
 
 사전에 등록한 동작과 가장 유사한 동작을 찾는 알고리즘을 통해 원하는 결과를 동작할 수 있도록 합니다.<br>
