@@ -2,9 +2,9 @@ This page briefly describes each node developed by the `node-red-contrib-motion-
 
 <br>
 
-# Body
+## Body
 
-## [pose-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-webcam)
+### [pose-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-webcam)
 
 A simple node that recognizes and visualizes pose using a webcam.
 
@@ -18,7 +18,7 @@ Specify a pose to save and press the capture button to record the pose model at 
 
 <br>
 
-## [pose-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-iotcam)
+### [pose-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-iotcam)
 
 A simple node that recognizes and visualizes pose using a external camera device which support Samsung SmartThings.
 
@@ -26,4 +26,4 @@ A simple node that recognizes and visualizes pose using a external camera device
 
 This node provides exactly the same function as the [pose-detection-webcam](#pose-detection-webcam) node, but there is a difference in using an external camera device.
 
-# Hand
+## Hand
