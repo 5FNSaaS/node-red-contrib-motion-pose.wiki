@@ -99,3 +99,15 @@ This node finds a pose similar to the hands pose model that is entered in real t
 To this end, the node must receive a pose array that has already been stored as input and a pose array that has been maintained for a specific time.
 
 If there is a similar pose, return the similarity with the name of the pose. If you have a similar pose, refer to 'Status' of the output data.
+
+<br>
+
+## Monitor
+
+### [monitor](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/monitor)
+
+A node for monitoring the pose/hand recognition screen in an external browser.
+
+You can check the screen being detected in the external environment through the pose/hand detection node.
+
+Apply the Server Url and Monitor Port of the detection node to the properties of this node.
