@@ -1,3 +1,5 @@
+There are several ways to use our motion-pose node.
+
 ## 1) Hands IoT Control Flow
 
 This flow shows how to control Samsung SmartThings IoT devices using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
