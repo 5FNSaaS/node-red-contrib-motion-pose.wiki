@@ -4,7 +4,7 @@ This page briefly describes each node developed by the `node-red-contrib-motion-
 
 ## 1) Body
 
-### a) [pose-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-webcam)
+### a) [pose-detect-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detect-webcam)
 
 A simple node that recognizes and visualizes pose using a webcam.
 
@@ -18,7 +18,7 @@ Specify a pose to save and press the capture button to record the pose model at 
 
 <br>
 
-### b) [pose-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-iotcam)
+### b) [pose-detect-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detect-iotcam)
 
 A simple node that recognizes and visualizes pose using a external camera device which support Samsung SmartThings.
 
@@ -28,7 +28,7 @@ This node provides exactly the same function as the [pose-detection-webcam](#pos
 
 <br>
 
-### c) [pose-similarity-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-register)
+### c) [pose-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-register)
 
 This node accepts a single key point, determines similarity of the saved pose , and derives whether registration is possible.
 
@@ -42,7 +42,7 @@ If there is a similar pose, return the similarity with the name of the pose. If 
 
 <br>
 
-### d) [pose-similarity-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-find)
+### d) [pose-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-find)
 
 This node receives a number of input key points (ex: sequence of continuous time) and determines the similarity to the saved pose, and derives the most similar pose.
 
@@ -56,7 +56,7 @@ If a similar pose exists, return the name and similarity of the pose. Refer to '
 
 ## 2) Hand
 
-### a) [hand-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-webcam)
+### a) [hand-detect-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detect-webcam)
 
 A simple node that recognizes and visualizes hand using a webcam.
 
@@ -70,7 +70,7 @@ Specify the hands pose to save and press the capture button to record the pose m
 
 <br>
 
-### b) [hand-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-iotcam)
+### b) [hand-detect-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detect-iotcam)
 
 A simple node that recognizes and visualizes hand using a external camera device which support Samsung SmartThings.
 
