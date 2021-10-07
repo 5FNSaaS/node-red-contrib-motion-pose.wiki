@@ -28,6 +28,7 @@ This flow shows how to enhance a home training exprience using node-red-contrib-
 This flow can do the follows.
 
 - start by Bixby utterances.
+  - [This capsule](https://github.com/5FNSaaS/BixbyPoseCapsule) was used to control Bixby using speech patterns in the flow.
 - connect a webcam or Samsung Smartthings IoT camera to recognize the motion.
 - count how many squats you did.
 - register custom motion to recognize and count.
