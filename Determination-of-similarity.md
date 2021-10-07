@@ -1,4 +1,4 @@
-# Determination of similarity
+
 
 ​	Through the Pose Detection Node, the three-dimensional coordinates (x, y, z) of the body part and the accuracy (visibility) of the coordinates are derived. First, array having  elements that is composed by body position coordinates is defined as a feature vector. Assuming that n body position data are used, the vector is as follows.
 
