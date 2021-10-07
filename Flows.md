@@ -2,7 +2,7 @@ There are several ways to use our motion-pose node.
 
 ## 1) Hands IoT Control Flow
 
-[This flow](https://flows.nodered.org/flow/25e347ba4db631cbe76c7d34e928e8a9/in/uPn0CBnoad4m)
+[This flow](https://flows.nodered.org/flow/11e9e20051be2accf8529913717c1047#)
  shows how to control Samsung SmartThings IoT devices using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
 
 This flow can do the follows.
@@ -14,7 +14,7 @@ This flow can do the follows.
 
 ## 2) Body IoT Control Flow
 
-[This flow](https://flows.nodered.org/flow/07589659baec7e590edf254135c5e857/in/uPn0CBnoad4m) shows how to control Samsung SmartThings IoT devices using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
+[This flow](https://flows.nodered.org/flow/07589659baec7e590edf254135c5e857#) shows how to control Samsung SmartThings IoT devices using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
 
 This flow can do the follows.
 - control IoT devices with body motion input from webcam or Samsung SmartThings IoT camera.
@@ -26,7 +26,7 @@ This flow can do the follows.
 
 ## 3) Body Home Training Flow
 
-[This flow](https://flows.nodered.org/flow/edf8f6f1a39d7d0f2e8ecaca1b0f9a38/in/uPn0CBnoad4m) shows how to enhance a home training exprience using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
+[This flow](https://flows.nodered.org/flow/246bfb2666a7c8f319a9e58001d992e9#) shows how to enhance a home training exprience using node-red-contrib-motion-pose and node-red-contrib-samsung-automation-studio-nodes.
 
 This flow can do the follows.
 
