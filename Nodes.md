@@ -26,4 +26,32 @@ A simple node that recognizes and visualizes pose using a external camera device
 
 This node provides exactly the same function as the [pose-detection-webcam](#pose-detection-webcam) node, but there is a difference in using an external camera device.
 
+<br>
+
+### [pose-similarity-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-register)
+
+This node accepts a single key point, determines similarity of the saved pose , and derives whether registration is possible.
+
+Please check the following [link](https://github.com/5FNSaaS/node-red-contrib-motion-pose/wiki/Determination-of-similarity) for the method referenced to calculate the similarity between poses (described in our project wiki topic).
+
+This node is used when the user wishes to register with a new pose. Check whether the pose is already registered by the user. Sensitivity can be set through node attributes.
+
+To this end, the node must receive a pose arrangement that has already been saved as input.
+
+If there is a similar pose, return the similarity with the name of the pose. If you have a similar pose, refer to 'Status' of the output data.
+
+<br>
+
+### [pose-similarity-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-find)
+
+This node receives a number of input key points (ex: sequence of continuous time) and determines the similarity to the saved pose, and derives the most similar pose.
+
+This node finds a pose similar to the pose model that enters in real-time input. Criteria to determine that they are similar can be set sensitivity through the properties of the node.
+
+To this end, nodes must receive an arrangement of pose that has already been stored as input.
+
+If a similar pose exists, return the name and similarity of the pose. Refer to 'status' of the output data for the presence of similar poses.
+
+<br>
+
 ## Hand
