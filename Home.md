@@ -76,10 +76,10 @@ Samsung Automation Studio for Mashup(SASM)을 활용해 삼성의 생태계를 �
 
 ![image](https://user-images.githubusercontent.com/45550607/136333628-1de65f15-ef3e-4839-bb53-de0dcd0172d5.png)
 
-- [motion pose collection](https://flows.nodered.org/collection/uPn0CBnoad4m)
+- [motion pose collection](https://flows.nodered.org/collection/MDvLUXQBFHGG)
 - [node-red-contrib-motion-pose](https://flows.nodered.org/node/node-red-contrib-motion-pose)
 
 **Flow**
-- [Hands IoT Control](https://flows.nodered.org/flow/25e347ba4db631cbe76c7d34e928e8a9)
-- [Body IoT Control](https://flows.nodered.org/flow/07589659baec7e590edf254135c5e857)
-- [Body Home Training](https://flows.nodered.org/flow/edf8f6f1a39d7d0f2e8ecaca1b0f9a38)
+- [Hands IoT Control](https://flows.nodered.org/flow/11e9e20051be2accf8529913717c1047/in/MDvLUXQBFHGG)
+- [Body IoT Control](https://flows.nodered.org/flow/07589659baec7e590edf254135c5e857/in/MDvLUXQBFHGG)
+- [Body Home Training](https://flows.nodered.org/flow/246bfb2666a7c8f319a9e58001d992e9/in/MDvLUXQBFHGG)
