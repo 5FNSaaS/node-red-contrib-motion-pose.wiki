@@ -42,7 +42,7 @@
 ## Solved
 
 <div align="center">
-<img src="">
+<img width="450px" src="https://user-images.githubusercontent.com/45550607/136340703-9c889aae-6cb7-47e5-ba59-b2f66023d862.gif">
 <img width="450px" src="https://user-images.githubusercontent.com/45550607/136331864-815c6c30-d59e-4eff-a460-9e20bb75bf32.gif">
 </div><br>
 
