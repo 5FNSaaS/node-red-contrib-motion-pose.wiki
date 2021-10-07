@@ -54,7 +54,7 @@
 ## Utilization Service Flow
 
 <div align="center">
-<img width="400px" src="https://user-images.githubusercontent.com/45550607/136343637-7819bef6-ced3-4360-b039-0b0dfb27652b.gif">
+<img width="400px" src="https://user-images.githubusercontent.com/45550607/136343637-7819bef6-ced3-4360-b039-0b0dfb27652b.gif"><br>
 <img width="400px" src="https://user-images.githubusercontent.com/45550607/136343648-43feb601-f20f-43a5-93a7-48d72020e8b9.gif">
 <img width="400px" src="https://user-images.githubusercontent.com/45550607/136343645-7c14aecf-3f9c-414d-a312-f1cb0ac3ec34.gif">
 </div><br>
