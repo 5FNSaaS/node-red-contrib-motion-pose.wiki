@@ -2,9 +2,9 @@ This page briefly describes each node developed by the `node-red-contrib-motion-
 
 <br>
 
-## Body
+## 1) Body
 
-### [pose-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-webcam)
+### a) [pose-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-webcam)
 
 A simple node that recognizes and visualizes pose using a webcam.
 
@@ -18,7 +18,7 @@ Specify a pose to save and press the capture button to record the pose model at 
 
 <br>
 
-### [pose-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-iotcam)
+### b) [pose-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-detection-iotcam)
 
 A simple node that recognizes and visualizes pose using a external camera device which support Samsung SmartThings.
 
@@ -28,7 +28,7 @@ This node provides exactly the same function as the [pose-detection-webcam](#pos
 
 <br>
 
-### [pose-similarity-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-register)
+### c) [pose-similarity-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-register)
 
 This node accepts a single key point, determines similarity of the saved pose , and derives whether registration is possible.
 
@@ -42,7 +42,7 @@ If there is a similar pose, return the similarity with the name of the pose. If 
 
 <br>
 
-### [pose-similarity-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-find)
+### d) [pose-similarity-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/body/pose-similarity-find)
 
 This node receives a number of input key points (ex: sequence of continuous time) and determines the similarity to the saved pose, and derives the most similar pose.
 
@@ -54,9 +54,9 @@ If a similar pose exists, return the name and similarity of the pose. Refer to '
 
 <br>
 
-## Hand
+## 2) Hand
 
-### [hand-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-webcam)
+### a) [hand-detection-webcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-webcam)
 
 A simple node that recognizes and visualizes hand using a webcam.
 
@@ -70,7 +70,7 @@ Specify the hands pose to save and press the capture button to record the pose m
 
 <br>
 
-### [hand-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-iotcam)
+### b) [hand-detection-iotcam](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-detection-iotcam)
 
 A simple node that recognizes and visualizes hand using a external camera device which support Samsung SmartThings.
 
@@ -78,7 +78,7 @@ This node provides exactly the same function as the [hand-detection-webcam](#han
 
 <br>
 
-### [hand-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-register)
+### c) [hand-register](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-register)
 
 This node receives a number of input key points (ex: sequence of continuous time) and determines the similarity to the saved hands pose, and whether registration is possible.
 
@@ -90,7 +90,7 @@ If there is a similar pose, return the similarity with the name of the pose. If 
 
 <br>
 
-### [hand-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-find)
+### d) [hand-find](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/hand/hand-find)
 
 This node receives a number of input key points (ex: sequence of continuous time) and determines the similarity to the saved hands pose, and derives the most similar pose.
 
@@ -102,9 +102,9 @@ If there is a similar pose, return the similarity with the name of the pose. If 
 
 <br>
 
-## Monitor
+## 3) Monitor
 
-### [monitor](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/monitor)
+### a) [monitor](https://github.com/5FNSaaS/node-red-contrib-motion-pose/tree/master/monitor)
 
 A node for monitoring the pose/hand recognition screen in an external browser.
 
